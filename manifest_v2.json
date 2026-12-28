@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "io.github.fovikhao2010.jump",
+    "restype": "quick_app",
+    "name": "奶龙跳一跳",
+    "description": "【付费游戏 · 4元】按住屏幕蓄力，松手让奶龙跳向下一个台子！草地岛、蛋糕台、冰晶台轮换出现，落到台子正中心连击加分，跳得越远台子越小、间距越大。专为 REDMI Watch 6 设计，运行流畅。\n\n【购买与激活】本游戏为付费游戏，完整版需在爱发电购买激活码激活（4元）。未激活可先试玩30秒。购买后在手表打开游戏进入激活页输入8位激活码点「激活」即可；激活时手表需连手机蓝牙联网一次，激活成功后离线也能玩。激活码一码一机，绑定首次激活的手表，请勿转发他人；换手表需联系作者解绑。虚拟商品，激活码发放后不支持退款。奶龙形象及游戏素材为作者原创，与小米、AstroBox无关。",
+    "preview": [
+      "media/preview1.png",
+      "media/preview2.webp",
+      "media/preview3.webp",
+      "media/preview-ip.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "z6wnhnr27s",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/nailong-jump-v1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
