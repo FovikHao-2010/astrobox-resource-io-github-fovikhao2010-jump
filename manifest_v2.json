@@ -21,10 +21,14 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/xingya-jump-v1.1.0.rpk",
-      "versionCode": 3,
+      "version": "1.4.0",
+      "file_name": "downloads/jump-v1.4.0-watch.rpk",
+      "versionCode": 5,
       "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "v1.4.0 新增完美落点连击: 落在云岛中心显示「完美连击 xN」, 连击分翻倍累加, 每 3 连击额外奖励 +5 分, 结算页显示本局最高连击; 普通落点连击清零。新增退出按钮 (菜单/游戏中/结算页), 返回键游戏中回主菜单。修复切后台蓄力状态残留与定时器未清理问题, 防连点与下落速度上限, 提升稳定性。"
+        },
         {
           "version": "1.1.0",
           "content": "改为免费使用，无需激活码，安装后即可完整游玩。"
@@ -36,29 +40,59 @@
       ]
     },
     "xmb10": {
-      "version": "1.3.0",
-      "file_name": "downloads/jump-v1.3.0-xmb10-xmb11.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/jump-v1.4.0-xmb10-xmb11.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "v1.4.0 新增完美落点连击: 落在云岛中心显示「完美连击 xN」, 连击分翻倍累加, 每 3 连击额外奖励 +5 分, 结算页显示本局最高连击; 普通落点连击清零。新增退出按钮 (菜单/游戏中/结算页), 返回键游戏中回主菜单。修复切后台蓄力状态残留与定时器未清理问题, 防连点与下落速度上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.3.0",
-      "file_name": "downloads/jump-v1.3.0-xmb9p-xmb10p.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/jump-v1.4.0-xmb9p-xmb10p.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "v1.4.0 新增完美落点连击: 落在云岛中心显示「完美连击 xN」, 连击分翻倍累加, 每 3 连击额外奖励 +5 分, 结算页显示本局最高连击; 普通落点连击清零。新增退出按钮 (菜单/游戏中/结算页), 返回键游戏中回主菜单。修复切后台蓄力状态残留与定时器未清理问题, 防连点与下落速度上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.3.0",
-      "file_name": "downloads/jump-v1.3.0-xmb10-xmb11.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/jump-v1.4.0-xmb10-xmb11.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "v1.4.0 新增完美落点连击: 落在云岛中心显示「完美连击 xN」, 连击分翻倍累加, 每 3 连击额外奖励 +5 分, 结算页显示本局最高连击; 普通落点连击清零。新增退出按钮 (菜单/游戏中/结算页), 返回键游戏中回主菜单。修复切后台蓄力状态残留与定时器未清理问题, 防连点与下落速度上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.3.0",
-      "file_name": "downloads/jump-v1.3.0-xmb9.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/jump-v1.4.0-xmb9.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "v1.4.0 新增完美落点连击: 落在云岛中心显示「完美连击 xN」, 连击分翻倍累加, 每 3 连击额外奖励 +5 分, 结算页显示本局最高连击; 普通落点连击清零。新增退出按钮 (菜单/游戏中/结算页), 返回键游戏中回主菜单。修复切后台蓄力状态残留与定时器未清理问题, 防连点与下落速度上限, 提升稳定性。"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.3.0",
-      "file_name": "downloads/jump-v1.3.0-xmb9p-xmb10p.rpk",
-      "versionCode": 4
+      "version": "1.4.0",
+      "file_name": "downloads/jump-v1.4.0-xmb9p-xmb10p.rpk",
+      "versionCode": 5,
+      "updatelogs": [
+        {
+          "version": "1.4.0",
+          "content": "v1.4.0 新增完美落点连击: 落在云岛中心显示「完美连击 xN」, 连击分翻倍累加, 每 3 连击额外奖励 +5 分, 结算页显示本局最高连击; 普通落点连击清零。新增退出按钮 (菜单/游戏中/结算页), 返回键游戏中回主菜单。修复切后台蓄力状态残留与定时器未清理问题, 防连点与下落速度上限, 提升稳定性。"
+        }
+      ]
     }
   },
   "ext": {}
